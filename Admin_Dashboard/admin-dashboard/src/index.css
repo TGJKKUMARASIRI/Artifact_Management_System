@@ -1,0 +1,42 @@
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden; /* Prevent expanding sidebar from pushing layout out */
+}
+
+.content {
+  flex: 1;              /* Take remaining space */
+  overflow-y: auto;     /* Allow vertical scrolling */
+  height: 100%;
+  padding: 20px;        /* Add spacing around the content */
+  padding-top: 0;
+  box-sizing: border-box; /* Include padding in width calculations */
+  margin: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

@@ -1,0 +1,10 @@
+there was an error when running the "npx create-react-app admin-dashboard"
+to resolve that "npm config set legacy-peer-deps true" command was run before the original command and things were went smoothly
+
+But when running the npm start there was module not found error
+To resolve that "npm install ajv@latest ajv-keywords@latest" command was run.
+After that npm start command worked fine
+
+"npm i react-router-dom@6 react-pro-sidebar formik yup" installed these packages
+
+to run - "npm start"
